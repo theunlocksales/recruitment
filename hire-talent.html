@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hire Talent — Talentaro Indore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.form{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.form .full{grid-column:1/-1}
+.field label{display:block;font-family:var(--mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.16em;color:var(--mute);margin-bottom:10px}
+.field input,.field select,.field textarea{
+  width:100%;padding:18px 20px;border:1px solid var(--line);border-radius:12px;
+  font-family:var(--sans);font-size:1rem;background:var(--paper);color:var(--ink);
+  transition:border .2s,background .2s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--ink);background:var(--cream)}
+.field textarea{resize:vertical;min-height:140px}
+@media(max-width:720px){.form{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="brand"><svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" stroke="#0b0b0c" stroke-width="1.4"/><path d="M11 14h18M20 14v16" stroke="#0b0b0c" stroke-width="1.6" stroke-linecap="round"/><circle cx="20" cy="14" r="2.2" fill="#ee6c3a"/></svg>Talentaro<sup>®</sup></a>
+  <div class="nav-links">
+    <a href="index.html">Home</a><a href="about.html">Studio</a><a href="recruitment.html">Recruitment</a><a href="training.html">Training</a><a href="courses.html">Courses</a><a href="industries.html">Industries</a><a href="contact.html">Contact</a><a href="hire-talent.html" class="nav-cta active">Hire Talent →</a>
+  </div>
+  <button class="burger" aria-label="menu"><span></span><span></span><span></span></button>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <div class="crumbs">Talentaro / Hire Talent</div>
+    <h1>Tell us who you're <em class="italic">hiring.</em></h1>
+    <p class="lede">Fill in the brief below — or just paste your JD. A senior recruiter from the relevant vertical will respond within 24 hours with a hiring plan and a timeline.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="grid-2" style="gap:80px;align-items:start">
+      <div class="reveal">
+        <div class="eyebrow"><span class="dot"></span> What happens next</div>
+        <h2 style="margin-top:18px;font-size:clamp(1.8rem,3vw,2.6rem)">A recruiter, not a<br><em class="italic">chatbot.</em></h2>
+        <ol style="list-style:none;margin-top:36px;display:flex;flex-direction:column;gap:24px;counter-reset:s">
+          <li style="display:grid;grid-template-columns:50px 1fr;gap:16px;counter-increment:s">
+            <div style="font-family:var(--serif);font-size:2rem;color:var(--ember);line-height:1">01</div>
+            <div><h3 style="font-size:1.2rem">We read your brief</h3><p style="color:var(--mute);font-size:.92rem;margin-top:6px">A senior recruiter from the relevant vertical reviews your role within working hours.</p></div>
+          </li>
+          <li style="display:grid;grid-template-columns:50px 1fr;gap:16px;counter-increment:s">
+            <div style="font-family:var(--serif);font-size:2rem;color:var(--ember);line-height:1">02</div>
+            <div><h3 style="font-size:1.2rem">A 30-minute call</h3><p style="color:var(--mute);font-size:.92rem;margin-top:6px">We dig into the role, the team, the must-haves and the deal-breakers. You leave with a hiring plan.</p></div>
+          </li>
+          <li style="display:grid;grid-template-columns:50px 1fr;gap:16px;counter-increment:s">
+            <div style="font-family:var(--serif);font-size:2rem;color:var(--ember);line-height:1">03</div>
+            <div><h3 style="font-size:1.2rem">First shortlist in 14 days</h3><p style="color:var(--mute);font-size:.92rem;margin-top:6px">Three to five real finalists, screened end-to-end, ready to walk into your interview room.</p></div>
+          </li>
+        </ol>
+        <div style="margin-top:50px;padding:30px;background:var(--cream);border-radius:14px">
+          <div class="mono" style="color:var(--ember);margin-bottom:8px">Our promise</div>
+          <p style="font-family:var(--serif);font-size:1.3rem;line-height:1.4">90-day replacement guarantee on every hire. If they leave or don't fit, we replace them — at no additional fee.</p>
+        </div>
+      </div>
+
+      <div class="reveal" style="background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:44px">
+        <h3 class="serif" style="font-size:1.8rem;margin-bottom:8px">Submit a role</h3>
+        <p style="color:var(--mute);font-size:.92rem;margin-bottom:30px">All fields except JD link are required.</p>
+        <form class="form" onsubmit="event.preventDefault();alert('Thanks — we\'ll be in touch within 24 hours.')">
+          <div class="field"><label>Your name</label><input type="text" required placeholder="Aanya Deshpande"></div>
+          <div class="field"><label>Work email</label><input type="email" required placeholder="you@company.com"></div>
+          <div class="field"><label>Company</label><input type="text" required placeholder="Northstack SaaS"></div>
+          <div class="field"><label>Phone</label><input type="tel" required placeholder="+91 ······"></div>
+          <div class="field full"><label>Role title</label><input type="text" required placeholder="Senior Backend Engineer"></div>
+          <div class="field"><label>Vertical</label>
+            <select><option>Tech &amp; Engineering</option><option>Sales &amp; GTM</option><option>Operations</option><option>Finance &amp; Accounts</option><option>Marketing &amp; Brand</option><option>Leadership</option><option>Other</option></select>
+          </div>
+          <div class="field"><label>Number of openings</label><input type="number" min="1" value="1"></div>
+          <div class="field full"><label>Tell us about the role</label><textarea placeholder="Stack, seniority, location, must-haves, anything weird about the team..."></textarea></div>
+          <div class="field full"><label>JD link (optional)</label><input type="url" placeholder="https://..."></div>
+          <div class="full"><button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">Send brief →</button></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><div class="foot-brand">Talentaro<sup>®</sup></div><p class="foot-tag">Recruitment &amp; learning, made in <em>Indore</em>, built for India.</p></div>
+      <div><h4>Studio</h4><ul><li><a href="about.html">About</a></li><li><a href="industries.html">Industries</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Hire</h4><ul><li><a href="recruitment.html">Recruitment</a></li><li><a href="hire-talent.html">Submit a role</a></li><li><a href="industries.html">Sectors</a></li></ul></div>
+      <div><h4>Learn</h4><ul><li><a href="training.html">Training</a></li><li><a href="courses.html">Courses</a></li><li><a href="contact.html">Enrol</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><div>© 2026 Talentaro Recruitment &amp; Learning Pvt. Ltd. · Indore, MP, India</div><div class="dev-credit">Designed &amp; developed by <a href="https://theunlocksales.in" target="_blank" rel="noopener">The Unlock Sales →</a></div></div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
